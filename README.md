@@ -2,12 +2,12 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle : 2.3.8
+## Version actuelle : 2.3.9
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.8/OMNIA_TELEMETRY_Mise_a_jour_2.3.8.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.8/OMNIA_TELEMETRY_Tablette_2.3.8.apk)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Mise_a_jour_2.3.9.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)
 
-En pilotage, les cinq commandes Moteurs, Électricité, NAV, SCM et Train restent au-dessus de Boost. Les commandes indisponibles sont grisées. Utilisez Personnaliser pour choisir un côté, ajuster la position avec le numéro ou les flèches et enregistrer par mode.
+En pilotage, Moteurs et Électricité occupent toute la largeur de la colonne au-dessus de Coque. NAV, SCM et Train sont espacés au-dessus de Boost. Les commandes indisponibles sont grisées. Utilisez Personnaliser pour choisir un côté, ajuster la position avec le numéro ou les flèches et enregistrer par mode.
 
 Le téléchargement et la préparation laissent l'ancienne fenêtre ouverte. L'installation affiche son avancement, vérifie le nouveau démarrage et tente de récupérer l'ancienne version si nécessaire. Le journal de l'installation est disponible dans le dossier local OMNIA, sous update-status.txt.
 
