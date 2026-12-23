@@ -2,14 +2,16 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle : 2.3.6
+## Version actuelle : 2.3.7
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.6/OMNIA_TELEMETRY_Mise_a_jour_2.3.6.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.6/OMNIA_TELEMETRY_Tablette_2.3.6.apk)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.7/OMNIA_TELEMETRY_Mise_a_jour_2.3.7.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.7/OMNIA_TELEMETRY_Tablette_2.3.7.apk)
 
-Une fois Windows installé, la recherche de mises à jour se fait automatiquement. Le panneau OMNIA permet de les installer en un clic et conserve la clé de télémétrie protégée sur le PC du joueur.
+Le téléchargement et la préparation laissent l'ancienne fenêtre ouverte ; l'installation affiche son avancement, vérifie le nouveau démarrage et tente de récupérer l'ancienne version si nécessaire. Le journal de l'installation est disponible dans le dossier local OMNIA, sous update-status.txt.
 
-Pour valider la mise à jour automatique depuis la version de transition 2.3.5, [télécharger la version 2.3.5](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.5/OMNIA_TELEMETRY_Mise_a_jour_2.3.5.exe), puis cliquer sur Vérifier et Installer sur le PC dans OMNIA.
+La recherche des mises à jour est automatique. Le panneau permet de les installer en un clic et conserve la clé de télémétrie protégée sur le PC du joueur. Si une ancienne version ne s'ouvre plus, lancer directement l'installateur Windows ci-dessus.
+
+Le cockpit suit le cap réellement transmis par le jeu, avec interpolation fluide et sans inventer une orientation absente. Le SDK ne fournit pas l'attitude 3D complète en espace.
 
 **Ce dépôt contient uniquement les paquets distribuables et leurs informations de version.** Le code original OMNIA et les éléments de marque OMNIA restent réservés à leur titulaire. La distribution des installateurs permet leur utilisation par les joueurs et ne constitue pas une licence open source. Les éléments et composants tiers restent soumis à leurs propres licences ; Star Citizen et ses marques appartiennent à leurs titulaires. OMNIA Télémétrie est une application communautaire indépendante de CIG.
 
