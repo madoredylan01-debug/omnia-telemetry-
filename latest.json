@@ -1,0 +1,4 @@
+{
+  "payload": "{\"schema\":1,\"version\":\"2.3.5\",\"exe\":{\"name\":\"OMNIA_TELEMETRY_Mise_a_jour_2.3.5.exe\",\"size\":4444160,\"sha256\":\"89840b570662cf1cb787e053d694d0bb3d779279c65ed4ee55f0be0ad408acc3\"},\"apk\":{\"name\":\"OMNIA_TELEMETRY_Tablette_2.3.5.apk\",\"size\":471477,\"sha256\":\"f1d64f23153af02206eb82f5703abadf8c7366d15abe82aee27fc6f3d76634f5\"}}",
+  "signature": "OmreGyphLFsa9tZmnfb74TvFbR3SQ4pvm4Wf5TQQazA6GyiJi7Jt85kVitugN6HrjGNeyfwbcqT3fPg1GFATCQ=="
+}
