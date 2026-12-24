@@ -2,19 +2,21 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle : 2.3.10
+## Version actuelle : 2.3.11
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.10/OMNIA_TELEMETRY_Mise_a_jour_2.3.10.exe)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.11/OMNIA_TELEMETRY_Mise_a_jour_2.3.11.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)
 
-Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.10 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
+Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.11 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
 
-### Cockpit 2.3.10
+### Cockpit 2.3.11
 
-- Les niveaux de carburant remplissent les jauges en hauteur. Le poste de tourelle affiche les armes et leur état. Le jeu ne fournit pas le stock par canon.
-- La proximité mineure reste un voyant discret. Les avis mineurs de propulsion et de moteur quantique sont filtrés pendant le voyage.
-- Dans **Touches de vol** sur Windows, vérifiez les touches de leurres et de brouillage dans le jeu avant d’activer l’option. Les raccourcis clavier sont facultatifs et désactivés par défaut. Ne les utilisez pas pendant une saisie dans le jeu. Pour les boucliers, renseignez uniquement les commandes réellement attribuées. Une diminution directe par face reste à confirmer.
-- Tests avec données et clavier simulés. Le fonctionnement dans Star Citizen et le rendu sur tablette restent à valider.
+- En pilotage, le bouton PIPS remplace la vue centrale par la gestion de puissance. COCKPIT ramène au vaisseau. Dans CALER, recopiez les trois nombres du jeu. La tablette mémorise cette base par modèle et estime ensuite les variations à partir des touches envoyées. La télémétrie ne donne pas les points réels. Recalez après une redistribution automatique, un changement extérieur ou un appui sans effet.
+- Sur PC, ouvrez Touches de vol. Vérifiez le profil avant de l’activer et enregistrez. H et J commandent les leurres et le brouillage. F5, F6 et F7 augmentent la puissance des armes, des moteurs et des boucliers. Alt gauche avec ces touches la diminue. F8 rééquilibre. Les touches sont envoyées uniquement en vol, dans les modes pris en charge, jeu au premier plan. Évitez les commandes pendant une saisie.
+- Vérifiez les raccourcis du pavé numérique dans le jeu avant de choisir le profil. Le 8, le 2, le 4 et le 6 visent les renforts avant, arrière, gauche et droite. Le 5 rééquilibre les faces. Une diminution directe par face reste à confirmer. OMNIA ne change pas les réglages du jeu.
+- Hangar rejoint les commandes fixes. Compteur central, jauges H₂ et QT, boucliers indépendants des moteurs, voyants mineurs de proximité et armement discrets.
+- Bioscan sans doublons, pictogrammes CIG, animation guidée par la fréquence cardiaque. En tourelle, le modèle du vaisseau accompagne les armes lorsque disponible. Les vues des tourelles individuelles et les stocks par canon restent indisponibles.
+- Les essais utilisent des données et des frappes simulées. Le rendu Android et les commandes en jeu restent à vérifier.
 
 En pilotage, Moteurs et Électricité occupent toute la largeur de la colonne au-dessus de Coque. NAV, SCM et Train sont espacés au-dessus de Boost. Les commandes indisponibles sont grisées. Utilisez Personnaliser pour choisir un côté, ajuster la position avec le numéro ou les flèches et enregistrer par mode.
 
