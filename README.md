@@ -2,14 +2,16 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle 2.3.24
+## Version actuelle 2.3.25
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.24/OMNIA_TELEMETRY_Mise_a_jour_2.3.24.exe)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.25/OMNIA_TELEMETRY_Mise_a_jour_2.3.25.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)
 
-Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.24 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
+Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.25 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
 
-### Version 2.3.24
+### Version 2.3.25
+
+- Bouclier arrière réaligné. La face sélectionnée indique les points estimés (≈) et la santé mesurée (%). Chaque sélection repart de 100 points, avec +60 ou −60 par commande envoyée. Le pas négatif reste à vérifier. La redistribution et les limites du jeu ne sont pas connues. ÉQUIL. efface l’estimation.
 
 - Suivi expérimental de la rotation visible dans le HUD en l’absence de cap. Si la silhouette reste fixe et que le cap manque, la tablette ne peut pas mesurer le virage.
 
