@@ -1,4 +1,4 @@
 {
-  "payload": "{\"schema\":1,\"version\":\"2.3.16\",\"exe\":{\"name\":\"OMNIA_TELEMETRY_Mise_a_jour_2.3.16.exe\",\"size\":7856640,\"sha256\":\"0251cbd7217902f92996704ce31c6771565d17911717937c5cbf847693229b7c\"},\"apk\":{\"name\":\"OMNIA_TELEMETRY_Tablette_2.3.16.apk\",\"size\":471475,\"sha256\":\"888215db59e6c97ee66c241ca1f4b141ad9ec841f3c82326e56d53088a05da88\"}}",
-  "signature": "w2eRdwWU9eAq2Hg3kRLagNEYTtStcKauEjMzl2GLheshpdeg6hImnoHjG1UB3FJDdNK3OSF4kU8OlRO5j6dGCg=="
+  "payload": "{\"schema\":1,\"version\":\"2.3.19\",\"exe\":{\"name\":\"OMNIA_TELEMETRY_Mise_a_jour_2.3.19.exe\",\"size\":7864320,\"sha256\":\"2a30985b1d35ba900f4243e962a1d5c80983e57bc64def0f11f9cd9af9b4d394\"},\"apk\":{\"name\":\"OMNIA_TELEMETRY_Tablette_2.3.19.apk\",\"size\":471475,\"sha256\":\"888215db59e6c97ee66c241ca1f4b141ad9ec841f3c82326e56d53088a05da88\"}}",
+  "signature": "ilSGiP0gsu71bGqhfhy7f6mJPoO5oQrSDpX2zm53JVBeB4GDMnjxD3TbmCKG0wNItZzAng2r7TPJVEf7713hDg=="
 }

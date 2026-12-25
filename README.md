@@ -2,14 +2,17 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle 2.3.16
+## Version actuelle 2.3.19
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.16/OMNIA_TELEMETRY_Mise_a_jour_2.3.16.exe)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.19/OMNIA_TELEMETRY_Mise_a_jour_2.3.19.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)
 
-Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.16 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
+Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.19 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
 
-### Essai 2.3.16
+### Essai 2.3.19
+
+- Voyants corrigés, constantes du pilote et rotation relative au premier cap reçu.
+- PIPS → Systèmes pour le quantum, le radar, la survie et le refroidissement. Les touches sont facultatives et les valeurs estimées.
 
 - Affichage 3D des vaisseaux compatibles et du personnage avec WebGL. La validation en jeu sur tablette reste en cours.
 
@@ -19,7 +22,7 @@ Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le
 - Jauges horizontales et boutons + près des faces configurées.
 
 - En pilotage, le bouton PIPS remplace la vue centrale par la gestion de puissance. COCKPIT ramène au vaisseau. Dans CALER, recopiez les trois nombres du jeu. La tablette mémorise cette base par modèle et estime ensuite les variations à partir des touches envoyées. La télémétrie ne donne pas les points réels. Recalez après une redistribution automatique, un changement extérieur ou un appui sans effet.
-- Sur PC, ouvrez Touches de vol. Vérifiez le profil avant de l’activer et enregistrez. H et J commandent les leurres et le brouillage. Alt gauche avec F5, F6 et F7 augmente la puissance des armes, des moteurs et des boucliers. Les touches seules la diminuent. Décochez l’option PIPS pour inverser ce sens. F8 rééquilibre. Les touches sont envoyées uniquement en vol, dans les modes pris en charge, jeu au premier plan. Évitez les commandes pendant une saisie.
+- Sur PC, ouvrez Touches de vol. Vérifiez le profil avant de l’activer et enregistrez. H et J commandent les leurres et le brouillage. F5, F6 et F7 augmentent la puissance des armes, des moteurs et des boucliers. Alt gauche avec ces touches la diminue. Décochez l’option PIPS pour inverser ce sens. F8 rééquilibre. Les touches sont envoyées uniquement en vol, dans les modes pris en charge, jeu au premier plan. Évitez les commandes pendant une saisie.
 - Vérifiez les raccourcis du pavé numérique dans le jeu avant de choisir le profil. Le 8, le 2, le 4 et le 6 visent les renforts avant, arrière, gauche et droite. Le 5 rééquilibre les faces. Une diminution directe par face reste à confirmer. OMNIA ne change pas les réglages du jeu.
 - Hangar rejoint les commandes fixes. Compteur central, jauges H₂ et QT, boucliers indépendants des moteurs, voyants mineurs de proximité et armement discrets.
 - Bioscan sans doublons, pictogrammes CIG, animation guidée par la fréquence cardiaque. En tourelle, le modèle du vaisseau accompagne les armes lorsque disponible. Les vues des tourelles individuelles et les stocks par canon restent indisponibles.
