@@ -2,14 +2,18 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle : 2.3.12
+## Version actuelle 2.3.16
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.12/OMNIA_TELEMETRY_Mise_a_jour_2.3.12.exe)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.16/OMNIA_TELEMETRY_Mise_a_jour_2.3.16.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)
 
-Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.12 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
+Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.16 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
 
-### Cockpit 2.3.12
+### Essai 2.3.16
+
+- Affichage 3D des vaisseaux compatibles et du personnage avec WebGL. La validation en jeu sur tablette reste en cours.
+
+### Cockpit
 
 - Bandeau d’alerte stabilisé, priorité aux alertes majeures et conservation du visuel pendant les interruptions d’image du même vaisseau.
 - Jauges horizontales et boutons + près des faces configurées.
