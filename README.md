@@ -2,18 +2,20 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle 2.3.21
+## Version actuelle 2.3.23
 
-- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.21/OMNIA_TELEMETRY_Mise_a_jour_2.3.21.exe)
+- [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.23/OMNIA_TELEMETRY_Mise_a_jour_2.3.23.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)
 
-Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.21 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
+Installez la mise à jour sur le PC en premier, puis reconnectez la tablette. Le lot 2.3.23 conserve le lanceur Android signé 2.3.9 à l’identique. Le PC sert la nouvelle interface à la tablette. Si une proposition Android apparaît pendant la mise à jour du PC, attendez son redémarrage avant de reconnecter la tablette.
 
-### Correctif 2.3.21
+### Version 2.3.23
+
+- Liberator 3D retravaillé et filtrage du décor. Les couleurs de dégâts projetées depuis le HUD sont indicatives. Leur position reste à valider en vol.
 
 - Correction de l’effacement du HUD après réception et ajout du diagnostic de capture.
 
-- Dans Touches de vol sur le PC, cochez « Partager la zone HUD du jeu avec la tablette » et enregistrez. Option désactivée par défaut, réservée au format 16/9 avec Star Citizen au premier plan. La mention HUD DIRECT apparaît quand le cadrage est reconnu. Sinon le modèle habituel reste disponible.
+- Dans Touches de vol sur le PC, cochez « Partager la zone HUD du jeu avec la tablette » et enregistrez. Option désactivée par défaut, réservée au format 16/9 avec Star Citizen au premier plan. La mention HUD · 3D apparaît avec un modèle chargé et un cadrage reconnu. HUD DIRECT indique la vue filtrée de secours. Sinon le modèle habituel reste disponible.
 - La zone de l’hologramme en haut à gauche est transmise sur le réseau local aux tablettes connectées. Les superpositions visibles dans cette zone peuvent aussi apparaître. Utilisez un réseau de confiance. Aucune capture enregistrée sur disque. Décochez cette option pour arrêter le partage.
 - Indicateurs du pilote sans fond carré, couleurs selon les niveaux.
 
