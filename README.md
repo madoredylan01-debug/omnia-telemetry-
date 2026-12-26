@@ -2,10 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.34
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.34/OMNIA_TELEMETRY_Mise_a_jour_2.3.34.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.34/OMNIA_TELEMETRY_Tablette_2.3.34.apk)
-- [Notes et limites](releases/v2.3.34/NOTES.txt)
+## Version 2.3.35
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.35/OMNIA_TELEMETRY_Mise_a_jour_2.3.35.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.35/OMNIA_TELEMETRY_Tablette_2.3.35.apk)
+- [Notes et limites](releases/v2.3.35/NOTES.txt)
+
+Coque translucide, arêtes du maillage et contours lumineux sur les modèles 3D disponibles. Rendu allégé en un passage sur les anciennes tablettes. La teinte indique les dégâts globaux. Les images de secours restent inchangées. Tests graphiques sur ordinateur, validation en jeu sur tablette à effectuer.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
