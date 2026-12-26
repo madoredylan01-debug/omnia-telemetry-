@@ -1,0 +1,5 @@
+OMNIA Télémétrie 2.3.32
+
+Suivi des petits mouvements visibles sur le HUD du jeu. Dans Touches de vol sur le PC, activer « Suivre la rotation via le HUD du jeu » et enregistrer. Star Citizen doit être au premier plan en 16/9. Voir le diagnostic HUD dans les réglages de la tablette. La première silhouette reconnue sert de référence. Le modèle suit les décalages et la rotation observés dans le plan de l’écran, avec lissage et amplitude limitée. Les commandes et les boucliers restent fixes. Le cap seul ne déclenche plus de rotation artificielle. Les axes 3D réels de roulis et de tangage ne sont pas fournis.
+Le PC calcule les décalages. Quand le modèle ou l’image du catalogue est chargé, la tablette reçoit les mesures sans flux PNG. Le mode léger reconnaît aussi les clients Android OMNIA sans numéro de système. Le suivi se suspend lorsque la page est masquée ou lorsque les PIPS sont affichés.
+L’APK reste identique. Mettre à jour le PC et rouvrir OMNIA sur la tablette. Tests sur captures synthétiques et données simulées. La fermeture native Android et les performances en jeu nécessitent encore une vérification sur appareil.

@@ -2,10 +2,14 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.31
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.31/OMNIA_TELEMETRY_Mise_a_jour_2.3.31.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.31/OMNIA_TELEMETRY_Tablette_2.3.31.apk)
-- [Notes et limites](releases/v2.3.31/NOTES.txt)
+## Version 2.3.32
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.32/OMNIA_TELEMETRY_Mise_a_jour_2.3.32.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.32/OMNIA_TELEMETRY_Tablette_2.3.32.apk)
+- [Notes et limites](releases/v2.3.32/NOTES.txt)
+
+Suivi des petits mouvements visibles sur le HUD du jeu. Dans Touches de vol sur le PC, activer « Suivre la rotation via le HUD du jeu » et enregistrer. Star Citizen doit être au premier plan en 16/9. Voir le diagnostic HUD dans les réglages de la tablette. La première silhouette reconnue sert de référence. Le modèle suit les décalages et la rotation observés dans le plan de l’écran, avec lissage et amplitude limitée. Les commandes et les boucliers restent fixes. Le cap seul ne déclenche plus de rotation artificielle. Les axes 3D réels de roulis et de tangage ne sont pas fournis.
+
+Le PC calcule les décalages. Quand le modèle ou l’image du catalogue est chargé, la tablette reçoit les mesures sans flux PNG. Le mode léger reconnaît aussi les clients Android OMNIA sans numéro de système. Le suivi se suspend lorsque la page est masquée ou lorsque les PIPS sont affichés.
 
 Le bandeau Quantum s’affiche dès le passage en NAV. Les réglages de la tablette indiquent les données reçues. Le suivi facultatif du HUD peut fournir une silhouette de secours si le catalogue est indisponible.
 
