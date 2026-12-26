@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.39
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.39/OMNIA_TELEMETRY_Mise_a_jour_2.3.39.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.39/OMNIA_TELEMETRY_Tablette_2.3.39.apk)
-- [Notes et limites](releases/v2.3.39/NOTES.txt)
+## Version 2.3.40
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.40/OMNIA_TELEMETRY_Mise_a_jour_2.3.40.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.40/OMNIA_TELEMETRY_Tablette_2.3.40.apk)
+- [Notes et limites](releases/v2.3.40/NOTES.txt)
 
-Le PC envoie la projection dans un format compatible avec les règles de chargement des images de la tablette. Les réglages distinguent les problèmes de modèle, de décodage et de détection du HUD. Mettre à jour le PC puis rouvrir OMNIA sur Android. APK inchangé. Le diagnostic « Rendu PC · 2.3.39 » confirme le chargement du modèle.
+Le PC calcule les contours à partir du relief visible et lisse les bords avant envoi. La projection reste en 320 × 320 sur Android. Les images de secours et la détection du HUD restent inchangées. Mettre à jour le PC puis rouvrir OMNIA sur Android. APK inchangé. Vérifier « Rendu PC · 2.3.40 » dans les réglages.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
