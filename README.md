@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.42
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.42/OMNIA_TELEMETRY_Mise_a_jour_2.3.42.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.42/OMNIA_TELEMETRY_Tablette_2.3.42.apk)
-- [Notes et limites](releases/v2.3.42/NOTES.txt)
+## Version 2.3.43
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.43/OMNIA_TELEMETRY_Mise_a_jour_2.3.43.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.43/OMNIA_TELEMETRY_Tablette_2.3.43.apk)
+- [Notes et limites](releases/v2.3.43/NOTES.txt)
 
-Lecture expérimentale de plusieurs blessures sur la même silhouette. Vérifiée sur deux photos, dont une avec tête et bras T3. Activer Blessures dans Touches de vol sur le PC. Les réglages de la tablette indiquent aussi la santé actuelle et le maximum transmis par le jeu. Rouvrir la tablette après mise à jour du PC. APK inchangé.
+Lecture expérimentale du HUD à pied. Coloration des zones touchées sur le squelette, suivi indépendant des blessures et diagnostic de capture dans les réglages. Rouvrir la tablette après mise à jour du PC. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
