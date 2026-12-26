@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.45
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.45/OMNIA_TELEMETRY_Mise_a_jour_2.3.45.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.45/OMNIA_TELEMETRY_Tablette_2.3.45.apk)
-- [Notes et limites](releases/v2.3.45/NOTES.txt)
+## Version 2.3.46
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.46/OMNIA_TELEMETRY_Mise_a_jour_2.3.46.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.46/OMNIA_TELEMETRY_Tablette_2.3.46.apk)
+- [Notes et limites](releases/v2.3.46/NOTES.txt)
 
-Chaque blessure confirmée reste visible jusqu’à six secondes après sa dernière lecture. Les changements de gravité demandent trois confirmations. Rouvrir la tablette après mise à jour du PC. APK inchangé.
+Le détecteur recherche les autres blessures sur la même silhouette même si leurs chiffres sont moins lumineux. Confirmation sur trois lectures dans une fenêtre de 4,2 secondes. Rouvrir la tablette après mise à jour du PC. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
