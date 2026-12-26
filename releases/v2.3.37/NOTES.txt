@@ -1,0 +1,12 @@
+OMNIA 2.3.37 • Hologrammes de vaisseaux
+
+Visuel agrandi selon la place disponible. Suivi expérimental des zones rouges et orange du HUD pour les pilotes et conducteurs. Activer le suivi HUD dans Touches de vol sur le PC, jeu au premier plan en 16/9. Projection approximative en vue initiale si la silhouette est reconnue. Les couleurs ne permettent pas de nommer le composant touché. Tests sur données synthétiques, couverture en jeu à confirmer.
+
+Journaux de diagnostic
+Fermer OMNIA sur les deux appareils. Lancer la mise à jour PC et rouvrir OMNIA sur la tablette. APK inchangé.
+Dans l’explorateur Windows ouvrir %LOCALAPPDATA%\OMNIA Telemetry Direct\data\journaux
+pc.log = démarrage et erreurs du relais. panneau.log = exception principale du panneau si elle survient.
+tablette.log = événements reçus sur le réseau local. Horaires UTC du PC. Une archive .1 par journal après 256 Kio.
+cockpit = entrée en vaisseau, image_3d = premier dessin 3D, perte_webgl = contexte graphique perdu.
+reprise_3d ou reprise_cockpit = marqueur encore présent à la reconnexion, si le stockage local est disponible. Un simple arrêt peut aussi le laisser.
+Une coupure brutale peut empêcher le dernier envoi. Aucune capture native Android. Cette version ne déplace pas le rendu vers le PC.

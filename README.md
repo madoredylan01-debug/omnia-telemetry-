@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.36
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.36/OMNIA_TELEMETRY_Mise_a_jour_2.3.36.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.36/OMNIA_TELEMETRY_Tablette_2.3.36.apk)
-- [Notes et limites](releases/v2.3.36/NOTES.txt)
+## Version 2.3.37
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.37/OMNIA_TELEMETRY_Mise_a_jour_2.3.37.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.37/OMNIA_TELEMETRY_Tablette_2.3.37.apk)
+- [Notes et limites](releases/v2.3.37/NOTES.txt)
 
-Le PC filtre les diagonales des panneaux presque plats. La coque est plus transparente et les contours plus contrastés sur les modèles 3D disponibles. Rendu allégé en un passage sur les anciennes tablettes. La teinte indique les dégâts globaux. Les images de secours restent inchangées. Tests graphiques sur ordinateur, validation en jeu sur tablette à effectuer.
+Visuel agrandi selon la place disponible. Suivi expérimental des zones rouges et orange du HUD pour les pilotes et conducteurs. Activer le suivi HUD dans Touches de vol sur le PC, jeu au premier plan en 16/9. Projection approximative en vue initiale si la silhouette est reconnue. Les couleurs ne permettent pas de nommer le composant touché. Tests sur données synthétiques, couverture en jeu à confirmer.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
