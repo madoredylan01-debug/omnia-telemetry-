@@ -2,12 +2,14 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.32
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.32/OMNIA_TELEMETRY_Mise_a_jour_2.3.32.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.32/OMNIA_TELEMETRY_Tablette_2.3.32.apk)
-- [Notes et limites](releases/v2.3.32/NOTES.txt)
+## Version 2.3.33
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.33/OMNIA_TELEMETRY_Mise_a_jour_2.3.33.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.33/OMNIA_TELEMETRY_Tablette_2.3.33.apk)
+- [Notes et limites](releases/v2.3.33/NOTES.txt)
 
-Suivi des petits mouvements visibles sur le HUD du jeu. Dans Touches de vol sur le PC, activer « Suivre la rotation via le HUD du jeu » et enregistrer. Star Citizen doit être au premier plan en 16/9. Voir le diagnostic HUD dans les réglages de la tablette. La première silhouette reconnue sert de référence. Le modèle suit les décalages et la rotation observés dans le plan de l’écran, avec lissage et amplitude limitée. Les commandes et les boucliers restent fixes. Le cap seul ne déclenche plus de rotation artificielle. Les axes 3D réels de roulis et de tangage ne sont pas fournis.
+Le suivi accepte davantage de couleurs de repères du HUD et filtre les détails lumineux changeants pour mesurer les petites rotations et les décalages. Une mesure rejetée ne coupe plus immédiatement le mouvement. Les boucliers restent fixes. Aucun changement de modèle.
+
+Dans Touches de vol sur le PC, cocher « Suivre la rotation via le HUD du jeu » et enregistrer. Laisser Star Citizen au premier plan en 16/9, vaisseau immobile au départ. Le suivi mesure le mouvement visible par rapport à la première silhouette reconnue. Les réglages de la tablette indiquent l’angle et les décalages X et Y ou l’état du suivi. Le cap ne sert pas à simuler une rotation.
 
 Le PC calcule les décalages. Quand le modèle ou l’image du catalogue est chargé, la tablette reçoit les mesures sans flux PNG. Le mode léger reconnaît aussi les clients Android OMNIA sans numéro de système. Le suivi se suspend lorsque la page est masquée ou lorsque les PIPS sont affichés.
 

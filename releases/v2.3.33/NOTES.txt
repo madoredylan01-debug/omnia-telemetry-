@@ -1,0 +1,7 @@
+OMNIA Télémétrie 2.3.33 — Pivotement du vaisseau
+
+Le suivi accepte davantage de couleurs de repères du HUD et filtre les détails lumineux changeants pour mesurer les petites rotations et les décalages. Une mesure rejetée ne coupe plus immédiatement le mouvement. Les boucliers restent fixes. Aucun changement de modèle.
+
+Dans Touches de vol sur le PC, cocher « Suivre la rotation via le HUD du jeu » et enregistrer. Laisser Star Citizen au premier plan en 16/9, vaisseau immobile au départ. Le suivi mesure le mouvement visible par rapport à la première silhouette reconnue. Les réglages de la tablette indiquent l’angle et les décalages X et Y ou l’état du suivi. Le cap ne sert pas à simuler une rotation.
+
+Mettre à jour le PC et rouvrir OMNIA sur la tablette. APK inchangé. Tests sur séquences synthétiques, à confirmer en vol.
