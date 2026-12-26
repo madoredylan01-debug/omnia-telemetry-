@@ -2,10 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.30
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.30/OMNIA_TELEMETRY_Mise_a_jour_2.3.30.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.30/OMNIA_TELEMETRY_Tablette_2.3.30.apk)
-- [Notes et limites](releases/v2.3.30/NOTES.txt)
+## Version 2.3.31
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.31/OMNIA_TELEMETRY_Mise_a_jour_2.3.31.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.31/OMNIA_TELEMETRY_Tablette_2.3.31.apk)
+- [Notes et limites](releases/v2.3.31/NOTES.txt)
+
+Le bandeau Quantum s’affiche dès le passage en NAV. Les réglages de la tablette indiquent les données reçues. Le suivi facultatif du HUD peut fournir une silhouette de secours si le catalogue est indisponible.
 
 Sur le PC, ouvrir OMNIA, vérifier les mises à jour puis installer. Attendre le redémarrage du relais avant de reconnecter la tablette. L'APK signé 2.3.9 est conservé à l'identique ; l'interface se met à jour depuis le PC.
 

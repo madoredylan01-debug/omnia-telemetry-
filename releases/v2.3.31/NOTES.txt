@@ -1,0 +1,7 @@
+OMNIA Télémétrie 2.3.31
+
+• Détection du siège pilote à partir du rôle ou du libellé de siège. Les commandes attendent le véhicule. Un siège passager, copilote ou tourelle ne suffit pas à autoriser le pilotage.
+• Bandeau de charge et calibration dès le mode NAV, y compris sans cible. Les données absentes sont indiquées par un tiret. Le lancement exige une charge et une calibration complètes, un état compatible et la commande du jeu. Le nom de destination peut manquer.
+• Si le modèle et la photo manquent, le suivi HUD facultatif peut restituer la silhouette filtrée du jeu quand elle est reconnue. Le suivi doit être activé sur PC, jeu au premier plan en 16/9. Une interruption de rendu ne doit plus arrêter les interrogations de la tablette.
+• Diagnostic dans les réglages de la tablette. Interface fournie par le PC, application Android inchangée.
+• Tests avec données simulées. Les conditions réelles dans Star Citizen, le rendu des modèles et les performances Android restent à vérifier.
