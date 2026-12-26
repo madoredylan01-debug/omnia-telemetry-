@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.40
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.40/OMNIA_TELEMETRY_Mise_a_jour_2.3.40.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.40/OMNIA_TELEMETRY_Tablette_2.3.40.apk)
-- [Notes et limites](releases/v2.3.40/NOTES.txt)
+## Version 2.3.41
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.41/OMNIA_TELEMETRY_Mise_a_jour_2.3.41.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.41/OMNIA_TELEMETRY_Tablette_2.3.41.apk)
+- [Notes et limites](releases/v2.3.41/NOTES.txt)
 
-Le PC calcule les contours à partir du relief visible et lisse les bords avant envoi. La projection reste en 320 × 320 sur Android. Les images de secours et la détection du HUD restent inchangées. Mettre à jour le PC puis rouvrir OMNIA sur Android. APK inchangé. Vérifier « Rendu PC · 2.3.40 » dans les réglages.
+Sur le PC, ouvrir Touches de vol, cocher « Blessures · lire le HUD en bas à gauche à pied » et enregistrer. Laisser le jeu au premier plan en 16/9. Une zone et un niveau apparaissent sur la silhouette après trois lectures concordantes. Seul le résultat est envoyé à la tablette. Une lecture absente ne garantit pas une absence de blessure. Tête T3 vérifiée sur photo, autres cas à confirmer. Rouvrir la tablette après mise à jour du PC. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
