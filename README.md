@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.43
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.43/OMNIA_TELEMETRY_Mise_a_jour_2.3.43.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.43/OMNIA_TELEMETRY_Tablette_2.3.43.apk)
-- [Notes et limites](releases/v2.3.43/NOTES.txt)
+## Version 2.3.44
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.44/OMNIA_TELEMETRY_Mise_a_jour_2.3.44.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.44/OMNIA_TELEMETRY_Tablette_2.3.44.apk)
+- [Notes et limites](releases/v2.3.44/NOTES.txt)
 
-Lecture expérimentale du HUD à pied. Coloration des zones touchées sur le squelette, suivi indépendant des blessures et diagnostic de capture dans les réglages. Rouvrir la tablette après mise à jour du PC. APK inchangé.
+Correction d’une confusion entre 1 et 3 sur les chiffres étroits du HUD. Lecture expérimentale à pied. Rouvrir la tablette après mise à jour du PC. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
