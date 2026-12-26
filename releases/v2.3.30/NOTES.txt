@@ -1,0 +1,9 @@
+OMNIA Télémétrie 2.3.30
+Correctif de la 2.3.29 d’essai, diffusé par le canal de mise à jour intégré.
+
+- PIPS : + Alt gauche + F5/F6/F7, − F5/F6/F7 ; F8 rééquilibre. Les touches de vol doivent être activées et Star Citizen au premier plan. Le réglage d’inversion est remis au sens confirmé par l’utilisateur, sans modifier les raccourcis du jeu. PIPS permis lorsque le pilote est posé, alimentation en service. Les systèmes auxiliaires restent configurables ; leurs points affichés sont des estimations locales, pas des valeurs mesurées.
+- Quantum : bandeau au-dessus de l’hologramme avec destination et durée/distance restantes en voyage. Bouton de lancement quand la télémétrie confirme navigation, charge et calibration complètes et action disponible dans le siège. Le PC revalide les conditions au clic.
+- Modèle 3D prioritaire, pas de capture HUD brute en remplacement. Si la capture facultative est active, elle peut estimer une rotation dans le plan ; sinon le cap transmis anime les changements de direction. Aucun tangage/roulis réel n’est fourni par cette API. Perte de bouclier par face, impact global et perte de coque visibles à partir de la télémétrie ; pas de localisation exacte des dégâts de coque.
+- Libellés de sièges simplifiés. Alerte propulsion filtrée pendant le voyage Quantum. Séquence de décodage HUD limitée sur Android 6.
+- L’APK Android signé 2.3.9 reste identique : le nouveau cockpit est servi automatiquement par le relais PC. Attendre la fin de la mise à jour du PC, puis reconnecter la tablette.
+- Tests automatisés locaux sur données simulées, commandes, état Quantum, sauvegarde de la phrase, contrôle de signature, et rollback de l’installateur. Pas de test réel du jeu, de la Lenovo Android 6 ou du rendement FPS sur cette machine. Installateur Windows non signé Authenticode ; manifeste OMNIA signé et SHA-256 vérifié.
