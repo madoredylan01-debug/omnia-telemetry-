@@ -2,6 +2,13 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.3.34
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.34/OMNIA_TELEMETRY_Mise_a_jour_2.3.34.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.34/OMNIA_TELEMETRY_Tablette_2.3.34.apk)
+- [Notes et limites](releases/v2.3.34/NOTES.txt)
+
+Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
+
 ## Version 2.3.33
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.33/OMNIA_TELEMETRY_Mise_a_jour_2.3.33.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.33/OMNIA_TELEMETRY_Tablette_2.3.33.apk)
