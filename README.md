@@ -2,7 +2,15 @@
 
 Canal officiel de distribution des versions compilées pour Windows et Android. Aucune inscription à GitHub n'est nécessaire pour installer les mises à jour.
 
-## Version actuelle 2.3.26
+## Essai public 2.3.29
+
+[Télécharger l’installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.29/OMNIA_TELEMETRY_Mise_a_jour_2.3.29.exe) · [Notes et limites](releases/v2.3.29/NOTES.txt)
+
+Affichage du vaisseau stabilisé, rotation limitée et intitulés des sièges simplifiés. Conservez l’application Android actuelle. Installateur non signé, à tester sur votre matériel. Cette version ne remplace pas la version automatique.
+
+SHA-256 Windows `84fd878c3001a8c3e7e25198545fe28764b7ab16e25eda35aee5329800d1083c`
+
+## Version stable 2.3.26
 
 - [Installation Windows](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.26/OMNIA_TELEMETRY_Mise_a_jour_2.3.26.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.9/OMNIA_TELEMETRY_Tablette_2.3.9.apk)

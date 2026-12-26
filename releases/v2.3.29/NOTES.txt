@@ -1,0 +1,8 @@
+OMNIA Télémétrie 2.3.29 • Version d’essai Windows x64
+
+- Le centre du cockpit ne montre plus la capture brute du HUD. Le modèle 3D est prioritaire. À défaut, une image ou un message reste visible.
+- Les changements de cap font pivoter le modèle temporairement, sans additionner les angles. Le suivi facultatif du HUD estime uniquement une rotation dans le plan. Le roulis et le tangage réels ne sont pas transmis par cette interface.
+- Glisser sur le modèle pour l’orienter, toucher brièvement pour le recentrer. Les commandes de bouclier restent fixes.
+- Libellés de sièges simplifiés. Le filtrage de propulsion pendant le voyage Quantum masque aussi les alertes de propulsion sévères pendant cette phase.
+- Aucune mise à jour Android requise. Relancer le client tablette après le redémarrage du relais PC.
+- L’installateur est non signé. Essais sur Windows et Android 6 et mesure de l’impact en jeu encore nécessaires. Sur les petites hauteurs d’écran, les touches peuvent descendre à 44 px. La version stable reste disponible.
