@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.47
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.47/OMNIA_TELEMETRY_Mise_a_jour_2.3.47.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.47/OMNIA_TELEMETRY_Tablette_2.3.47.apk)
-- [Notes et limites](releases/v2.3.47/NOTES.txt)
+## Version 2.3.48
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.48/OMNIA_TELEMETRY_Mise_a_jour_2.3.48.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.48/OMNIA_TELEMETRY_Tablette_2.3.48.apk)
+- [Notes et limites](releases/v2.3.48/NOTES.txt)
 
-Amélioration de la lecture simultanée de la tête et du bras lorsque le chiffre de la tête est moins visible. Rouvrir la tablette après mise à jour du PC. APK inchangé.
+Dans le panneau Windows, cliquez sur « Ouvrir le tableau de bord PC ». La fenêtre locale utilise Edge ou Chrome, avec repli sur le navigateur par défaut. Le PC fonctionne sans tablette et sans QR code. La tablette peut rester connectée en parallèle. Le bouton ⛶ active le plein écran. Les raccourcis clavier exigent Star Citizen au premier plan. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
