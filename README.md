@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.49
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.49/OMNIA_TELEMETRY_Mise_a_jour_2.3.49.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.49/OMNIA_TELEMETRY_Tablette_2.3.49.apk)
-- [Notes et limites](releases/v2.3.49/NOTES.txt)
+## Version 2.3.50
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.50/OMNIA_TELEMETRY_Mise_a_jour_2.3.50.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.50/OMNIA_TELEMETRY_Tablette_2.3.50.apk)
+- [Notes et limites](releases/v2.3.50/NOTES.txt)
 
-Boucliers espacés de la coque, cadrage adapté aux rotations et relief plus marqué. Essai des autres fichiers 3D disponibles pour le même modèle. Dans Touches de vol, cliquer dans une case et appuyer sur la combinaison configurée dans Star Citizen. Alt gauche et Alt Gr sont distincts. Suppr efface. APK inchangé.
+Touches de vol accepte F1 à F12, seules ou avec Alt gauche ou Alt Gr. Alt + F4 et Alt Gr + F4 sont bloqués. Un avertissement signale les raccourcis déjà utilisés pour les PIPS. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
