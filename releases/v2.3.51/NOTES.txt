@@ -1,0 +1,12 @@
+OMNIA 2.3.51 • Import des touches Star Citizen
+
+Dans Touches de vol, cliquer sur Lire les touches SC ou choisir un profil XML. Vérifier les touches proposées pour les leurres, le brouillage et les boucliers, puis enregistrer. Les affectations indisponibles restent inchangées. Aucun fichier du jeu modifié. APK inchangé.
+
+Journaux de diagnostic
+Fermer OMNIA sur les deux appareils. Lancer la mise à jour PC et rouvrir OMNIA sur la tablette. APK inchangé.
+Dans l’explorateur Windows ouvrir %LOCALAPPDATA%\OMNIA Telemetry Direct\data\journaux
+pc.log = démarrage et erreurs du relais. panneau.log = exception principale du panneau si elle survient.
+tablette.log = événements reçus sur le réseau local. Horaires UTC du PC. Une archive .1 par journal après 256 Kio.
+cockpit = entrée en vaisseau, projection_pc = vue reçue du PC, erreur_projection = échec, image_3d = premier dessin 3D, perte_webgl = contexte graphique perdu.
+reprise_3d ou reprise_cockpit = marqueur encore présent à la reconnexion, si le stockage local est disponible. Un simple arrêt peut aussi le laisser.
+Une coupure brutale peut empêcher le dernier envoi. Aucune capture native Android. 
