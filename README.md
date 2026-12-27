@@ -2,6 +2,16 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.3.63
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.63/OMNIA_TELEMETRY_Mise_a_jour_2.3.63.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.63/OMNIA_TELEMETRY_Tablette_2.3.63.apk)
+- [Notes et réglages](releases/v2.3.63/NOTES.txt)
+
+90 nouvelles répliques pour la copilote. Elle vous accueille avec votre pseudo, adapte ses messages à votre siège et varie les alertes.
+
+Sur le PC, cochez « Voix FR » et « Voix taquine » puis cliquez sur « Enregistrer les alertes ». Si vous avez déjà la 2.3.62, mettez à jour le PC et rouvrez OMNIA sur la tablette. L’APK reste inchangé.
+
 ## Version 2.3.62
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.62/OMNIA_TELEMETRY_Mise_a_jour_2.3.62.exe)

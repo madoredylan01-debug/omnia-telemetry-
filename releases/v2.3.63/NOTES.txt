@@ -1,0 +1,9 @@
+OMNIA Télémétrie 2.3.63 • 27 décembre 2026
+
+Depuis le panneau Windows, cliquez sur « Vérifier » dans Mises à jour et installez la version proposée. Rouvrez ensuite OMNIA sur la tablette. L’APK reste identique à celui de la 2.3.62.
+
+Dans « Alertes sur le PC », cochez « Voix FR » et « Voix taquine », puis « Enregistrer les alertes ». La voix classique reste disponible en décochant « Voix taquine ».
+
+90 nouvelles répliques pour l’accueil, les sièges et les alertes. OMNIA utilise le pseudo transmis par le jeu. Pour les pseudos sans enregistrement dédié, la synthèse vocale de Windows lit le nom localement avant la réplique. Sa prononciation dépend de la voix installée.
+
+La copilote adapte ses messages au poste reconnu. Quand le siège est inconnu, elle utilise un accueil générique. Les messages tournent sans répétition immédiate et les alertes passent avant les plaisanteries. La détection dépend de la télémétrie disponible.
