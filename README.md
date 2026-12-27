@@ -2,6 +2,16 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.4.7
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.4.7/OMNIA_TELEMETRY_Mise_a_jour_2.4.7.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.4.7/OMNIA_TELEMETRY_Tablette_2.4.7.apk)
+- [Nouveautés et réglages](releases/v2.4.7/NOTES.txt)
+
+Sur le PC, cliquez sur **Vérifier**, puis **Installer sur le PC**. Rouvrez ensuite OMNIA sur la tablette. L’application Android reste identique à celle de la 2.3.63.
+
+Sept nouvelles répliques et un accueil adapté à l’heure locale du PC.
+
 ## Version 2.4.5
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.4.5/OMNIA_TELEMETRY_Mise_a_jour_2.4.5.exe)
