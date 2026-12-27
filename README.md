@@ -2,6 +2,16 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.3.62
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.62/OMNIA_TELEMETRY_Mise_a_jour_2.3.62.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.62/OMNIA_TELEMETRY_Tablette_2.3.62.apk)
+- [Notes et limites](releases/v2.3.62/NOTES.txt)
+
+Sur le PC, activez « Voix FR » et « Voix taquine » dans les alertes pour entendre la nouvelle voix. Cliquez sur « Tester le son ». La voix classique reste disponible.
+
+Les boucliers incurvés suivent les mouvements détectés du vaisseau. Après la mise à jour Windows, rouvrez OMNIA sur la tablette. L’APK de la 2.3.52 reste compatible.
+
 ## Version 2.3.52
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.52/OMNIA_TELEMETRY_Mise_a_jour_2.3.52.exe)
 - [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.52/OMNIA_TELEMETRY_Tablette_2.3.52.apk)
