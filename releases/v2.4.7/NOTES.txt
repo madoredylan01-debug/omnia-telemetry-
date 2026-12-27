@@ -1,0 +1,23 @@
+OMNIA Télémétrie 2.4.7 • 27 décembre 2026
+
+La copilote choisit ses répliques selon l’heure locale du PC au moment de parler. Matin de 6 h à midi, déjeuner de midi à 14 h, après-midi de 14 h à 18 h, soirée de 18 h à 22 h et nuit de 22 h à 6 h.
+Sept nouveaux enregistrements pour l’accueil et le siège de pilotage. La fréquence reste identique et les alertes gardent la priorité.
+Dans le launcher, cliquez sur Vérifier puis Installer sur le PC. Aucune réinstallation Android nécessaire si vous avez déjà la tablette de la 2.4.5.
+
+OMNIA Télémétrie 2.4.5 • 27 décembre 2026
+
+Sur Windows, ouvrez Mises à jour, cliquez sur Vérifier, puis Installer sur le PC. Rouvrez l’application sur la tablette. Si vous avez déjà la version Android distribuée avec OMNIA 2.3.63, aucune réinstallation Android n’est nécessaire.
+
+Cockpit et personnage
+Le suivi du HUD mesure les déplacements et la rotation à l’écran pour animer l’hologramme OMNIA. Activez-le dans HUD / Log en jouant au premier plan en 16/9. Une perte de suivi fige la dernière pose. Le PC conserve la capture localement.
+Le filtre de dégâts exige une baisse de coque et plusieurs observations concordantes sur le modèle. Il peut omettre des dégâts anciens, brefs ou non signalés par la télémétrie. Les zones colorées restent indicatives.
+Le rythme cardiaque est affiché en haut de la vue du personnage. Le second tracé à côté du squelette a été supprimé.
+
+Son et copilote
+Choisissez individuellement vos 26 alertes. Tester le son ne sauvegarde rien. Utilisez Sauvegarder pour conserver les choix.
+La copilote utilise les enregistrements OMNIA sans préambule Windows. Elle attend quatre secondes au même poste et espace ses commentaires de siège d’au moins 90 secondes. Les alertes restent prioritaires.
+Le micro est facultatif. Les bilans chiffrés demandés à la voix sont affichés à l’écran. Leur lecture par Windows est facultative et désactivée par défaut. La commande « Demande un hangar » contacte directement la station si disponible.
+Le carnet de vol facultatif conserve sur le PC les 30 dernières sessions, tous pilotes confondus. Ses réglages et la consommation du relais se trouvent dans Copilote vocale.
+
+Journal de jeu
+HUD / Log permet de désactiver la lecture automatique de Game.log ou de sélectionner le fichier. OMNIA traite localement les nouvelles lignes reconnues. Les écrans associés peuvent afficher les noms des protagonistes et les lieux des événements récents dans Infos. Les données en direct restent prioritaires.
