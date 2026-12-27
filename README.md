@@ -2,6 +2,16 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.4.5
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.4.5/OMNIA_TELEMETRY_Mise_a_jour_2.4.5.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.4.5/OMNIA_TELEMETRY_Tablette_2.4.5.apk)
+- [Nouveautés et réglages](releases/v2.4.5/NOTES.txt)
+
+Sur le PC, cliquez sur **Vérifier**, puis **Installer sur le PC**. Rouvrez ensuite OMNIA sur la tablette. L’application Android reste identique à celle de la 2.3.63.
+
+Cette version regroupe le suivi de l’hologramme, le filtrage des reflets, les 26 alertes personnalisables, les nouvelles voix de la copilote, le carnet de vol facultatif et la détection de Game.log. Les commentaires de siège sont espacés et le rythme cardiaque reste affiché en haut.
+
 ## Version 2.3.63
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.63/OMNIA_TELEMETRY_Mise_a_jour_2.3.63.exe)
