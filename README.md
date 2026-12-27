@@ -2,12 +2,12 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
-## Version 2.3.51
-- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.51/OMNIA_TELEMETRY_Mise_a_jour_2.3.51.exe)
-- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.51/OMNIA_TELEMETRY_Tablette_2.3.51.apk)
-- [Notes et limites](releases/v2.3.51/NOTES.txt)
+## Version 2.3.52
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.52/OMNIA_TELEMETRY_Mise_a_jour_2.3.52.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.3.52/OMNIA_TELEMETRY_Tablette_2.3.52.apk)
+- [Notes et limites](releases/v2.3.52/NOTES.txt)
 
-Dans Touches de vol, cliquer sur Lire les touches SC ou choisir un profil XML. Vérifier les touches proposées pour les leurres, le brouillage et les boucliers, puis enregistrer. Les affectations indisponibles restent inchangées. Aucun fichier du jeu modifié. APK inchangé.
+Nouveau relief des coques et éclairage directionnel. Sur tablette, projection jusqu’à 448 px calculée sur le PC, mise en cache et conservée pendant les impacts. Rouvrir le tableau de bord après mise à jour. APK inchangé.
 
 Journaux de diagnostic PC et tablette. Mettre à jour le PC puis rouvrir OMNIA sur la tablette. APK inchangé.
 
