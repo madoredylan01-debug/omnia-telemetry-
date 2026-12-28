@@ -1,0 +1,16 @@
+OMNIA Télémétrie 2.5.2 • 28 décembre 2026
+
+Mise à jour
+Sur Windows, ouvrez Mises à jour, cliquez sur Vérifier, puis sur Installer. Fermez ensuite complètement OMNIA sur la tablette et rouvrez-le. Vos réglages et le code de la tablette sont conservés. Aucune réinstallation Android nécessaire.
+
+Corrections
+Bioscan : les jambes du personnage ne devraient plus disparaître sur les tablettes anciennes.
+Nyx : points de transit de Glaciem, stations QV Breaker, stations PSS et ceintures ajoutés à la carte, d'après les fichiers du jeu 5.0.0.
+Levski : nouvelle illustration de la station.
+Quantum : le trajet et votre vaisseau s'affichent sur la carte, à la place de la barre d'avancement.
+
+Limites
+Si le jeu ne transmet pas le départ, ou si la destination n'est pas sur la carte, OMNIA l'indique et la direction du trajet est seulement indicative.
+Les stations signalées comme cachées dans les fichiers du jeu n'apparaissent que si le jeu les transmet.
+Contrôlé en simulation, pas encore en jeu ni sur une tablette ancienne.
+Les autres réglages et limites sont ceux des versions 2.5.0 et 2.5.1.
