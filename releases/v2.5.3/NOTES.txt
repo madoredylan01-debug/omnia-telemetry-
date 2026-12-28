@@ -1,0 +1,12 @@
+OMNIA Télémétrie 2.5.3 • 28 décembre 2026
+
+Mise à jour
+Sur Windows, ouvrez Mises à jour, cliquez sur Vérifier, puis sur Installer. Fermez ensuite complètement OMNIA sur la tablette et rouvrez-le. Vos réglages et le code de la tablette sont conservés. Aucune réinstallation Android nécessaire.
+
+Correction
+Tablettes anciennes (Android 4 à 7) : l'affichage utilise beaucoup moins de mémoire, pour éviter que l'application se coupe. Les images sont allégées et la carte libère la mémoire quand on la ferme.
+Si l'application se coupe quand même, OMNIA le note à la reconnexion dans le diagnostic du PC.
+
+Limites
+Mesuré en simulation, pas encore sur une vraie tablette ancienne.
+Les autres réglages et limites sont ceux des versions 2.5.0 à 2.5.2.
