@@ -1,0 +1,12 @@
+OMNIA Télémétrie 2.5.1 • 28 décembre 2026
+
+Mise à jour
+Sur Windows, ouvrez Mises à jour, cliquez sur Vérifier, puis sur Installer. Fermez ensuite complètement OMNIA sur la tablette et rouvrez-le. Vos réglages et le code de la tablette sont conservés. Aucune réinstallation Android nécessaire.
+
+Corrections
+Munitions à pied : nouveau lecteur du compteur affiché par le jeu, sans calibrage. Cochez une fois la lecture des munitions dans Touches et HUD. L’image est analysée sur votre PC et n’est jamais envoyée.
+Game.log : OMNIA le trouve automatiquement, même si le jeu est fermé ou installé dans un dossier personnalisé, et retient son emplacement.
+
+Limites
+Le lecteur de munitions a été contrôlé sur une vraie capture du jeu et sur des images simulées, pas encore en direct ni sur écran ultra-large. S’il n’est pas sûr, il affiche un tiret.
+Les autres réglages et limites sont ceux de la version 2.5.0.
