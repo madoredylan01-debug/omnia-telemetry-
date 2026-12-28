@@ -1,0 +1,22 @@
+OMNIA Télémétrie 2.5.0 • 28 décembre 2026
+
+Mise à jour
+Sur Windows, ouvrez Mises à jour, cliquez sur Vérifier, puis Installer sur le PC. Fermez ensuite complètement OMNIA sur la tablette et rouvrez-le. Vos réglages et le code de la tablette sont conservés. Aucune réinstallation Android nécessaire.
+Nouveaux utilisateurs : ouvrez l’installateur Windows, puis installez l’application Android et scannez le QR code du launcher.
+
+Nouveautés
+Nouveau launcher, avec sauvegarde des réglages et retour automatique à l’ancienne version si la nouvelle ne démarre pas.
+Nouvel affichage tablette : cockpit, puissance, équipement, Quantum et Bioscan. Le bouton Classique ouvre l’ancien affichage.
+Boucliers, leurres, brouillage, SCM et NAV se commandent directement en touchant l’écran.
+Carte de Stanton, Pyro et Nyx avec trajet Quantum, marqueurs et vue planétaire.
+
+Réglages à faire une fois
+Leurres, brouillage et boucliers : activez les touches de vol dans Touches et HUD, et vérifiez qu’elles correspondent à celles du jeu. Pour diminuer un bouclier, choisissez d’abord une touche dans le jeu, puis la même dans OMNIA.
+Personnage animé, munitions et blessures : cochez ces options dans Touches et HUD.
+
+Limites
+Cette version a été contrôlée par des essais automatisés avec une télémétrie simulée. Signalez-nous ce qui ne fonctionne pas en jeu.
+Le jeu n’envoie pas votre position exacte : la carte montre le lieu transmis ou le dernier lieu connu.
+Les répartitions de puissance sont théoriques. L’équipement affiché est celui d’origine du vaisseau. Le sac à dos et les armes du personnage sont des illustrations.
+Lieux et prix : données de la version 5.0.0 du jeu et relevés de joueurs, figés au 28 décembre 2026. Sources : Star Citizen Wiki API (api.star-citizen.wiki) et UEX (uexcorp.space). Usage non commercial.
+L’installateur n’a pas de certificat Windows : un avertissement SmartScreen peut apparaître.
