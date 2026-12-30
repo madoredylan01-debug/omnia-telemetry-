@@ -2,6 +2,15 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.5.8
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.8/OMNIA_TELEMETRY_Mise_a_jour_2.5.8.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.8/OMNIA_TELEMETRY_Tablette_2.5.8.apk)
+
+Première installation : téléchargez l’installateur Windows et ouvrez-le, puis installez l’application Android sur la tablette. Déjà équipé : sur le PC, cliquez sur **Vérifier**, puis installez la mise à jour. L’application Android reste identique.
+
+Nouveauté : mode Corpo sur invitation, avec partage en direct du vaisseau, de la position et de la santé entre membres. Le partage est coupé par défaut : chaque joueur choisit ce qu’il montre et peut l’arrêter à tout moment. Ces données passent par un serveur hébergé chez Cloudflare, qui ne les enregistre pas.
+
 ## Version 2.5.7
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.7/OMNIA_TELEMETRY_Mise_a_jour_2.5.7.exe)
