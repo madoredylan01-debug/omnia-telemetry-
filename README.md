@@ -2,6 +2,15 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.5.10
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.10/OMNIA_TELEMETRY_Mise_a_jour_2.5.10.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.10/OMNIA_TELEMETRY_Tablette_2.5.10.apk)
+
+Première installation : téléchargez l’installateur Windows et ouvrez-le, puis installez l’application Android sur la tablette. Déjà équipé : sur le PC, cliquez sur **Vérifier**, puis installez la mise à jour. L’application Android reste identique.
+
+Correction : sur la carte, le vaisseau d’un ami avance pendant son saut quantum et ne disparaît plus à l’arrivée. Quand le jeu ne donne pas le lieu exact, OMNIA garde le dernier lieu connu et l’indique.
+
 ## Version 2.5.9
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.9/OMNIA_TELEMETRY_Mise_a_jour_2.5.9.exe)
