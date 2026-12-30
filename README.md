@@ -2,6 +2,15 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.5.7
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.7/OMNIA_TELEMETRY_Mise_a_jour_2.5.7.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.7/OMNIA_TELEMETRY_Tablette_2.5.7.apk)
+
+Première installation : téléchargez l’installateur Windows et ouvrez-le, puis installez l’application Android sur la tablette. Déjà équipé : sur le PC, cliquez sur **Vérifier**, puis installez la mise à jour. L’application Android reste identique.
+
+Nouveautés : commandes en jeu par-dessus Star Citizen, cockpit PC pour deuxième écran, écran tactile Corsair Xeneon Edge (première version, pas encore essayée sur un vrai écran), boutons par constructeur, et mode Corpo sur invitation, entièrement manuel : aucune donnée du jeu n’est envoyée.
+
 ## Version 2.5.6
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.6/OMNIA_TELEMETRY_Mise_a_jour_2.5.6.exe)
