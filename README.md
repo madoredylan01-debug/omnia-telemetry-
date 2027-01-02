@@ -2,6 +2,15 @@
 
 Canal officiel de distribution Windows et Android. Aucun compte GitHub nécessaire.
 
+## Version 2.5.14
+
+- [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.14/OMNIA_TELEMETRY_Mise_a_jour_2.5.14.exe)
+- [Application Android](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.14/OMNIA_TELEMETRY_Tablette_2.5.14.apk)
+
+Première installation : téléchargez l’installateur Windows et ouvrez-le, puis installez l’application Android sur la tablette. Déjà équipé : sur le PC, cliquez sur **Vérifier**, puis installez la mise à jour. L’application Android reste identique.
+
+Corpo : « À pied à bord probable » quand un membre quitte son siège sans quitter le vaisseau, équipage rattaché plus prudemment, menu et pouls à jour, positions mesurées limitées à 30 secondes. Tablette : le code à 8 chiffres accepte les espaces et les tirets.
+
 ## Version 2.5.13
 
 - [Installateur Windows x64](https://raw.githubusercontent.com/madoredylan01-debug/omnia-telemetry-/main/releases/v2.5.13/OMNIA_TELEMETRY_Mise_a_jour_2.5.13.exe)
